@@ -1,1 +1,0 @@
-var right = 2;
